@@ -1,0 +1,6 @@
+{
+  "name": "Health AI Assistant",
+  "description": "An AI-powered diagnosis support and personalized healthcare recommendation assistant designed for elderly usability with high legibility and clear, straightforward flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "health-ai-assistant",
+  "version": "1.0.0",
+  "description": "Android Native Kotlin/Compose Symptom Checker",
+  "scripts": {
+    "build": "echo 'Android app build handled by compile_applet via Gradle'"
+  }
+}
